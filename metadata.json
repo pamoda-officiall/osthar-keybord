@@ -1,0 +1,6 @@
+{
+  "name": "Osthar Keyboard",
+  "description": "Ultra-fast, zero-lag Sinhala, Singlish & English Android Keyboard (Kotlin + XML) with live interactive simulator and full Android Studio project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
